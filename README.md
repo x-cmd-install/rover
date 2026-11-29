@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.1.0` (2026-11-19)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 10
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 2953 · **Open PRs**: 19 · **Closed issues**: 695 · **Open issues**: 102 · **Commits**: 3238
+- **Releases**: 177 · **Merged PRs**: 2955 · **Open PRs**: 19 · **Closed issues**: 695 · **Open issues**: 102 · **Commits**: 3240
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 129 | 15 | 1 | 0 | 135 |
-| last60d | 2026-09-29 | 4 | 345 | 15 | 1 | 1 | 353 |
-| 90d | 2026-08-30 | 4 | 503 | 15 | 1 | 1 | 500 |
-| last180d | 2026-06-01 | 9 | 771 | 19 | 5 | 2 | 764 |
-| 360d | 2025-12-03 | 18 | 1158 | 19 | 16 | 2 | 1156 |
-| last720d | 2024-12-08 | 58 | 1670 | 19 | 48 | 9 | 1650 |
+| 30d | 2026-10-30 | 1 | 131 | 14 | 1 | 0 | 120 |
+| last60d | 2026-09-30 | 4 | 333 | 15 | 1 | 1 | 209 |
+| 90d | 2026-08-31 | 4 | 503 | 15 | 1 | 1 | 484 |
+| last180d | 2026-06-02 | 9 | 765 | 19 | 4 | 2 | 735 |
+| 360d | 2025-12-04 | 18 | 1160 | 19 | 16 | 2 | 1145 |
+| last720d | 2024-12-09 | 58 | 1671 | 19 | 47 | 9 | 1652 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:41:28Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:03:21Z._
