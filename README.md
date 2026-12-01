@@ -24,16 +24,6 @@ Total: **139,739** lines of code across **937** files in the top 5 languages.
 | Toml | 1,007 | 107 | 139 | 24 |
 | Yaml | 344 | 39 | 22 | 7 |
 
-## OpenSSF Scorecard
-
-Overall score: **7.2 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/apollographql/rover>
@@ -43,27 +33,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.1.0` (2026-11-19)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 455 · **Forks**: 94 · **Open issues**: 797 · **Contributors**: 109
+- **Stars**: 456 · **Forks**: 94 · **Open issues**: 798 · **Contributors**: 109
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 2956 · **Open PRs**: 21 · **Closed issues**: 695 · **Open issues**: 102 · **Commits**: 3241
+- **Releases**: 177 · **Merged PRs**: 2961 · **Open PRs**: 21 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3245
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 129 | 16 | 1 | 0 | 121 |
-| last60d | 2026-10-01 | 4 | 287 | 17 | 1 | 1 | 210 |
-| 90d | 2026-09-01 | 4 | 504 | 17 | 1 | 1 | 485 |
-| last180d | 2026-06-03 | 9 | 765 | 21 | 4 | 2 | 736 |
-| 360d | 2025-12-05 | 18 | 1159 | 21 | 16 | 2 | 1146 |
-| last720d | 2024-12-10 | 58 | 1670 | 21 | 47 | 9 | 1650 |
+| 30d | 2026-11-01 | 1 | 133 | 16 | 1 | 1 | 125 |
+| last60d | 2026-10-02 | 4 | 269 | 17 | 1 | 2 | 214 |
+| 90d | 2026-09-02 | 4 | 505 | 17 | 1 | 2 | 489 |
+| last180d | 2026-06-04 | 9 | 765 | 21 | 4 | 3 | 740 |
+| 360d | 2025-12-06 | 18 | 1162 | 21 | 16 | 3 | 1150 |
+| last720d | 2024-12-11 | 58 | 1675 | 21 | 47 | 10 | 1652 |
 
 ## Release assets
 
@@ -89,4 +79,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:23:17Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:15:19Z._
