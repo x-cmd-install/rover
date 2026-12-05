@@ -14,11 +14,11 @@ x install rover
 
 ## Code insight
 
-Total: **139,750** lines of code across **937** files in the top 5 languages.
+Total: **141,085** lines of code across **943** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 118,432 | 3,794 | 14,761 | 800 |
+| Rust | 119,767 | 3,821 | 14,914 | 806 |
 | Json | 16,001 | 0 | 0 | 6 |
 | Graphql | 3,445 | 12 | 377 | 100 |
 | Toml | 1,007 | 107 | 139 | 24 |
@@ -33,7 +33,7 @@ Total: **139,750** lines of code across **937** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.1.0` (2026-11-19)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **139,750** lines of code across **937** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 2970 · **Open PRs**: 31 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3254
+- **Releases**: 177 · **Merged PRs**: 2975 · **Open PRs**: 28 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3259
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 127 | 26 | 0 | 1 | 134 |
-| last60d | 2026-10-05 | 3 | 236 | 27 | 1 | 2 | 223 |
-| 90d | 2026-09-05 | 4 | 503 | 27 | 1 | 2 | 498 |
-| last180d | 2026-06-07 | 9 | 762 | 31 | 4 | 3 | 749 |
-| 360d | 2025-12-09 | 18 | 1168 | 31 | 16 | 3 | 1159 |
-| last720d | 2024-12-14 | 57 | 1682 | 31 | 46 | 10 | 1657 |
+| 30d | 2026-11-05 | 1 | 128 | 22 | 0 | 1 | 139 |
+| last60d | 2026-10-06 | 3 | 230 | 24 | 1 | 2 | 228 |
+| 90d | 2026-09-06 | 4 | 506 | 24 | 1 | 2 | 503 |
+| last180d | 2026-06-08 | 9 | 762 | 28 | 4 | 3 | 754 |
+| 360d | 2025-12-10 | 18 | 1172 | 28 | 15 | 3 | 1164 |
+| last720d | 2024-12-15 | 57 | 1687 | 28 | 46 | 10 | 1662 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:40:34Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:08:05Z._
