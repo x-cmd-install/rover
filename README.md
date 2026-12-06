@@ -48,12 +48,12 @@ Total: **141,085** lines of code across **943** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 128 | 22 | 0 | 1 | 139 |
-| last60d | 2026-10-06 | 3 | 230 | 24 | 1 | 2 | 228 |
-| 90d | 2026-09-06 | 4 | 506 | 24 | 1 | 2 | 503 |
-| last180d | 2026-06-08 | 9 | 762 | 28 | 4 | 3 | 754 |
-| 360d | 2025-12-10 | 18 | 1172 | 28 | 15 | 3 | 1164 |
-| last720d | 2024-12-15 | 57 | 1687 | 28 | 46 | 10 | 1662 |
+| 30d | 2026-11-06 | 1 | 115 | 20 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 2 | 227 | 24 | 1 | 2 | 0 |
+| 90d | 2026-09-07 | 4 | 501 | 24 | 1 | 2 | 0 |
+| last180d | 2026-06-09 | 9 | 757 | 28 | 4 | 3 | 0 |
+| 360d | 2025-12-11 | 18 | 1171 | 28 | 14 | 3 | 0 |
+| last720d | 2024-12-16 | 57 | 1685 | 28 | 45 | 10 | 1662 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:08:05Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:29:52Z._
