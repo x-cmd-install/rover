@@ -14,14 +14,14 @@ x install rover
 
 ## Code insight
 
-Total: **141,085** lines of code across **943** files in the top 5 languages.
+Total: **141,123** lines of code across **943** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 119,767 | 3,821 | 14,914 | 806 |
+| Rust | 119,810 | 3,826 | 14,922 | 806 |
 | Json | 16,001 | 0 | 0 | 6 |
 | Graphql | 3,445 | 12 | 377 | 100 |
-| Toml | 1,007 | 107 | 139 | 24 |
+| Toml | 1,002 | 107 | 143 | 24 |
 | Yaml | 344 | 39 | 22 | 7 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **141,085** lines of code across **943** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.1.0` (2026-11-19)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 456 · **Forks**: 94 · **Open issues**: 798 · **Contributors**: 109
+- **Stars**: 456 · **Forks**: 95 · **Open issues**: 798 · **Contributors**: 109
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 2975 · **Open PRs**: 28 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3259
+- **Releases**: 177 · **Merged PRs**: 2989 · **Open PRs**: 23 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3273
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 115 | 20 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 2 | 227 | 24 | 1 | 2 | 0 |
-| 90d | 2026-09-07 | 4 | 501 | 24 | 1 | 2 | 0 |
-| last180d | 2026-06-09 | 9 | 757 | 28 | 4 | 3 | 0 |
-| 360d | 2025-12-11 | 18 | 1171 | 28 | 14 | 3 | 0 |
-| last720d | 2024-12-16 | 57 | 1685 | 28 | 45 | 10 | 1662 |
+| 30d | 2026-11-08 | 1 | 123 | 16 | 0 | 1 | 102 |
+| last60d | 2026-10-09 | 2 | 235 | 19 | 1 | 2 | 229 |
+| 90d | 2026-09-09 | 4 | 506 | 19 | 1 | 2 | 491 |
+| last180d | 2026-06-11 | 9 | 761 | 23 | 4 | 3 | 751 |
+| 360d | 2025-12-13 | 18 | 1181 | 23 | 14 | 3 | 1172 |
+| last720d | 2024-12-18 | 56 | 1691 | 23 | 45 | 10 | 1670 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:29:52Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:28:17Z._
