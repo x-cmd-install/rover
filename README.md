@@ -14,13 +14,13 @@ x install rover
 
 ## Code insight
 
-Total: **143,951** lines of code across **950** files in the top 5 languages.
+Total: **146,377** lines of code across **952** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 122,628 | 3,867 | 15,193 | 813 |
+| Rust | 125,047 | 3,901 | 15,389 | 815 |
 | Json | 16,001 | 0 | 0 | 6 |
-| Graphql | 3,445 | 12 | 377 | 100 |
+| Graphql | 3,452 | 12 | 377 | 100 |
 | Toml | 1,012 | 107 | 144 | 24 |
 | Yaml | 344 | 39 | 22 | 7 |
 
@@ -33,7 +33,7 @@ Total: **143,951** lines of code across **950** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.1.0` (2026-11-19)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **143,951** lines of code across **950** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 3003 · **Open PRs**: 18 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3287
+- **Releases**: 177 · **Merged PRs**: 3012 · **Open PRs**: 9 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3296
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 123 | 12 | 0 | 1 | 116 |
-| last60d | 2026-10-10 | 2 | 244 | 15 | 1 | 2 | 243 |
-| 90d | 2026-09-10 | 4 | 515 | 15 | 1 | 2 | 505 |
-| last180d | 2026-06-12 | 9 | 773 | 18 | 4 | 3 | 765 |
-| 360d | 2025-12-14 | 18 | 1195 | 18 | 14 | 3 | 1186 |
-| last720d | 2024-12-19 | 56 | 1702 | 18 | 45 | 10 | 1682 |
+| 30d | 2026-11-10 | 1 | 129 | 3 | 0 | 1 | 125 |
+| last60d | 2026-10-11 | 2 | 251 | 6 | 1 | 2 | 252 |
+| 90d | 2026-09-11 | 4 | 519 | 6 | 1 | 2 | 514 |
+| last180d | 2026-06-13 | 9 | 782 | 9 | 4 | 3 | 774 |
+| 360d | 2025-12-15 | 18 | 1201 | 9 | 14 | 3 | 1195 |
+| last720d | 2024-12-20 | 56 | 1706 | 9 | 45 | 10 | 1687 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:27:40Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:56:03Z._
