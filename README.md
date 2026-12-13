@@ -24,6 +24,16 @@ Total: **146,377** lines of code across **952** files in the top 5 languages.
 | Toml | 1,012 | 107 | 144 | 24 |
 | Yaml | 344 | 39 | 22 | 7 |
 
+## OpenSSF Scorecard
+
+Overall score: **7.2 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/apollographql/rover>
@@ -38,22 +48,22 @@ Total: **146,377** lines of code across **952** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 456 · **Forks**: 95 · **Open issues**: 798 · **Contributors**: 110
+- **Stars**: 456 · **Forks**: 95 · **Open issues**: 798 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 3014 · **Open PRs**: 8 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3298
+- **Releases**: 177 · **Merged PRs**: 3014 · **Open PRs**: 9 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 115 | 2 | 0 | 1 | 127 |
-| last60d | 2026-10-13 | 2 | 247 | 5 | 1 | 2 | 254 |
-| 90d | 2026-09-13 | 4 | 519 | 5 | 1 | 2 | 516 |
-| last180d | 2026-06-15 | 9 | 779 | 8 | 4 | 3 | 776 |
-| 360d | 2025-12-17 | 17 | 1202 | 8 | 14 | 3 | 1197 |
-| last720d | 2024-12-22 | 56 | 1706 | 8 | 45 | 10 | 1683 |
+| 30d | 2026-11-13 | 1 | 112 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-14 | 2 | 245 | 6 | 1 | 2 | 0 |
+| 90d | 2026-09-14 | 4 | 513 | 6 | 1 | 2 | 0 |
+| last180d | 2026-06-16 | 9 | 777 | 9 | 4 | 3 | 0 |
+| 360d | 2025-12-18 | 17 | 1199 | 9 | 14 | 3 | 0 |
+| last720d | 2024-12-23 | 56 | 1706 | 9 | 45 | 10 | 1683 |
 
 ## Release assets
 
@@ -79,4 +89,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:41:03Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:01:52Z._

@@ -24,6 +24,16 @@ x install rover
 | Toml | 1,012 | 107 | 144 | 24 |
 | Yaml | 344 | 39 | 22 | 7 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **7.2 / 10**
+
+评分最低的几项:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/apollographql/rover>
@@ -38,22 +48,22 @@ x install rover
 
 ## 流行度
 
-- **Star**: 456 · **Fork**: 95 · **开放 issue**: 798 · **贡献者**: 110
+- **Star**: 456 · **Fork**: 95 · **开放 issue**: 798 · **贡献者**: 111
 
 ## 累计统计
 
-- **发布数**: 177 · **已合并 PR**: 3014 · **开放 PR**: 8 · **已关闭 issue**: 695 · **开放 issue**: 103 · **提交数**: 3298
+- **发布数**: 177 · **已合并 PR**: 3014 · **开放 PR**: 9 · **已关闭 issue**: 695 · **开放 issue**: 103 · **提交数**: 3298
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 115 | 2 | 0 | 1 | 127 |
-| last60d | 2026-10-13 | 2 | 247 | 5 | 1 | 2 | 254 |
-| 90d | 2026-09-13 | 4 | 519 | 5 | 1 | 2 | 516 |
-| last180d | 2026-06-15 | 9 | 779 | 8 | 4 | 3 | 776 |
-| 360d | 2025-12-17 | 17 | 1202 | 8 | 14 | 3 | 1197 |
-| last720d | 2024-12-22 | 56 | 1706 | 8 | 45 | 10 | 1683 |
+| 30d | 2026-11-13 | 1 | 112 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-14 | 2 | 245 | 6 | 1 | 2 | 0 |
+| 90d | 2026-09-14 | 4 | 513 | 6 | 1 | 2 | 0 |
+| last180d | 2026-06-16 | 9 | 777 | 9 | 4 | 3 | 0 |
+| 360d | 2025-12-18 | 17 | 1199 | 9 | 14 | 3 | 0 |
+| last720d | 2024-12-23 | 56 | 1706 | 9 | 45 | 10 | 1683 |
 
 ## Release 资产
 
@@ -79,4 +89,4 @@ rover 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:41:03Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T15:01:53Z._
