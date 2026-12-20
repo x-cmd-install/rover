@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 89 | 10 | 0 | 1 | 86 |
-| last60d | 2026-10-19 | 2 | 228 | 13 | 1 | 2 | 228 |
-| 90d | 2026-09-19 | 4 | 482 | 13 | 1 | 2 | 485 |
-| last180d | 2026-06-21 | 9 | 767 | 16 | 3 | 2 | 759 |
-| 360d | 2025-12-23 | 16 | 1195 | 16 | 14 | 3 | 1193 |
-| last720d | 2024-12-28 | 56 | 1706 | 16 | 45 | 9 | 1683 |
+| 30d | 2026-11-20 | 0 | 77 | 10 | 0 | 1 | 62 |
+| last60d | 2026-10-21 | 2 | 215 | 13 | 1 | 2 | 210 |
+| 90d | 2026-09-21 | 4 | 476 | 13 | 1 | 2 | 442 |
+| last180d | 2026-06-23 | 9 | 759 | 16 | 1 | 2 | 739 |
+| 360d | 2025-12-25 | 16 | 1195 | 16 | 14 | 3 | 1192 |
+| last720d | 2024-12-30 | 56 | 1706 | 16 | 45 | 9 | 1683 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:15:27Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:40:58Z._
