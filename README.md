@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 3014 · **Open PRs**: 16 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3298
+- **Releases**: 177 · **Merged PRs**: 3014 · **Open PRs**: 13 · **Closed issues**: 695 · **Open issues**: 103 · **Commits**: 3298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 70 | 10 | 0 | 1 | 62 |
-| last60d | 2026-10-23 | 1 | 204 | 13 | 1 | 1 | 210 |
-| 90d | 2026-09-23 | 4 | 459 | 13 | 1 | 2 | 442 |
-| last180d | 2026-06-25 | 9 | 752 | 16 | 1 | 2 | 739 |
-| 360d | 2025-12-27 | 16 | 1195 | 16 | 14 | 3 | 1192 |
-| last720d | 2025-01-01 | 56 | 1706 | 16 | 45 | 9 | 1683 |
+| 30d | 2026-11-23 | 0 | 62 | 10 | 0 | 1 | 62 |
+| last60d | 2026-10-24 | 1 | 201 | 13 | 1 | 1 | 210 |
+| 90d | 2026-09-24 | 4 | 450 | 13 | 1 | 2 | 442 |
+| last180d | 2026-06-26 | 9 | 751 | 13 | 1 | 2 | 739 |
+| 360d | 2025-12-28 | 16 | 1195 | 13 | 14 | 3 | 1192 |
+| last720d | 2025-01-02 | 56 | 1702 | 13 | 45 | 9 | 1683 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:42:06Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:56:28Z._
