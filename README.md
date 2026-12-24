@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 456 · **Forks**: 95 · **Open issues**: 798 · **Contributors**: 111
+- **Stars**: 457 · **Forks**: 95 · **Open issues**: 798 · **Contributors**: 111
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 62 | 10 | 0 | 1 | 62 |
-| last60d | 2026-10-24 | 1 | 201 | 13 | 1 | 1 | 210 |
-| 90d | 2026-09-24 | 4 | 450 | 13 | 1 | 2 | 442 |
-| last180d | 2026-06-26 | 9 | 751 | 13 | 1 | 2 | 739 |
-| 360d | 2025-12-28 | 16 | 1195 | 13 | 14 | 3 | 1192 |
-| last720d | 2025-01-02 | 56 | 1702 | 13 | 45 | 9 | 1683 |
+| 30d | 2026-11-24 | 0 | 59 | 10 | 0 | 1 | 62 |
+| last60d | 2026-10-25 | 1 | 200 | 13 | 1 | 1 | 210 |
+| 90d | 2026-09-25 | 4 | 443 | 13 | 1 | 2 | 442 |
+| last180d | 2026-06-27 | 9 | 750 | 13 | 1 | 2 | 739 |
+| 360d | 2025-12-29 | 16 | 1195 | 13 | 14 | 3 | 1192 |
+| last720d | 2025-01-03 | 56 | 1695 | 13 | 45 | 9 | 1681 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:56:28Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:47:37Z._
