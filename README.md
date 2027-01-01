@@ -26,7 +26,7 @@ Total: **146,377** lines of code across **952** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.2 / 10**
+Overall score: **7.1 / 10**
 
 Lowest-scoring checks:
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 37 | 10 | 0 | 0 | 44 |
-| last60d | 2026-11-01 | 1 | 184 | 13 | 1 | 1 | 184 |
-| 90d | 2026-10-02 | 4 | 321 | 13 | 1 | 2 | 306 |
-| last180d | 2026-07-04 | 6 | 732 | 13 | 1 | 2 | 721 |
-| 360d | 2026-01-05 | 16 | 1191 | 13 | 13 | 3 | 1176 |
-| last720d | 2025-01-10 | 56 | 1684 | 13 | 45 | 9 | 1663 |
+| 30d | 2026-12-02 | 0 | 32 | 10 | 0 | 0 | 44 |
+| last60d | 2026-11-02 | 1 | 181 | 13 | 1 | 1 | 184 |
+| 90d | 2026-10-03 | 4 | 312 | 13 | 1 | 2 | 306 |
+| last180d | 2026-07-05 | 6 | 730 | 13 | 1 | 2 | 721 |
+| 360d | 2026-01-06 | 16 | 1187 | 13 | 13 | 3 | 1176 |
+| last720d | 2025-01-11 | 56 | 1682 | 13 | 45 | 9 | 1663 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for rover lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:25:07Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:02:17Z._
